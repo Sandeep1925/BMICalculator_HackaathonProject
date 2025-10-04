@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="9" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-04T15:49:03 IST" name="BMICalculatorSuite" finished-at="2025-10-04T15:50:04 IST" duration-ms="60669">
+    <groups>
+      <group name="valid">
+        <method signature="BMITestcases.testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" name="testValidBMI" class="com.BMICalculator.testcases.BMITestcases"/>
+      </group> <!-- valid -->
+      <group name="bmi">
+        <method signature="BMITestcases.testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" name="testValidBMI" class="com.BMICalculator.testcases.BMITestcases"/>
+      </group> <!-- bmi -->
+    </groups>
+    <test started-at="2025-10-04T15:49:03 IST" name="BMI Test Cases" finished-at="2025-10-04T15:50:04 IST" duration-ms="60669">
+      <class name="com.BMICalculator.testcases.BMITestcases">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:03 IST" name="setup" finished-at="2025-10-04T15:49:37 IST" duration-ms="33540" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:39 IST" name="testValidBMI" data-provider="ValidData" finished-at="2025-10-04T15:49:44 IST" duration-ms="4580" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[170.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Centimeters]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[65.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kilograms]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidBMI -->
+        <test-method signature="testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:44 IST" name="testValidBMI" data-provider="ValidData" finished-at="2025-10-04T15:49:47 IST" duration-ms="3031" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[68.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Inches]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[150.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pounds]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidBMI -->
+        <test-method signature="testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:47 IST" name="testValidBMI" data-provider="ValidData" finished-at="2025-10-04T15:49:50 IST" duration-ms="3825" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Feet]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[120.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pounds]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidBMI -->
+        <test-method signature="testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:50 IST" name="testValidBMI" data-provider="ValidData" finished-at="2025-10-04T15:49:54 IST" duration-ms="3636" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[180.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Centimeters]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[75.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kilograms]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidBMI -->
+        <test-method signature="testValidBMI(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:54 IST" name="testValidBMI" data-provider="ValidData" finished-at="2025-10-04T15:49:59 IST" duration-ms="5207" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[6.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Feet]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[160.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pounds]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidBMI -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.BMICalculator.testcases.BMITestcases@6f0b0a5e]" started-at="2025-10-04T15:49:59 IST" name="tearDown" finished-at="2025-10-04T15:50:04 IST" duration-ms="4377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.BMICalculator.testcases.BMITestcases -->
+    </test> <!-- BMI Test Cases -->
+  </suite> <!-- BMICalculatorSuite -->
+</testng-results>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="BMICalculatorSuite" parallel="false">
+    <test name="BMI Test Cases">
+        <classes>
+            <class name="com.BMICalculator.testcases.BMITestcases">
+                <methods>
+                   
+                    <include name="testValidBMI"/>
+                   
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+ <listeners>
+        <listener class-name="com.BMICalculator.utility.ExtentReportManager"/>
+    </listeners>
+    
+</suite>
